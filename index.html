@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Store Checkout & Receipt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DEVSUMMIT STORE</h1>
+        <p>Smart Checkout & Receipt Generator</p>
+
+        <div class="checkout">
+            <div class="form-box">
+                <h2>Checkout Form</h2>
+
+                <label>Customer Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name">
+
+                <label>Product Price (EGP)</label>
+                <input type="number" id="price" placeholder="Enter price" min="0.01">
+
+                <label>Quantity</label>
+                <input type="number" id="quantity" placeholder="Enter quantity" min="1">
+
+                <label>Customer Tier</label>
+                <select id="tier">
+                    <option value="Regular">Regular</option>
+                    <option value="VIP">VIP</option>
+                </select>
+
+                <label>Payment Method</label>
+                <select id="payment">
+                    <option value="cash">Cash</option>
+                    <option value="card">Card</option>
+                    <option value="wallet">Wallet</option>
+                </select>
+
+                <label>Promo Code (Optional)</label>
+                <input type="text" id="promoCode" placeholder="MEGA10 / VIP25 / FREESHIP">
+
+                <label>Notes (Optional)</label>
+                <textarea id="notes" placeholder="Delivery notes"></textarea>
+
+                <button type="button" onclick="generateReceipt()">
+                    Calculate & Generate Receipt
+                </button>
+            </div>
+
+            <div class="receipt-box">
+                <h2>Order Receipt</h2>
+                <pre id="receipt">Your receipt will appear here...</pre>
+                <button type="button" onclick="window.print()">
+                    Print Receipt
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

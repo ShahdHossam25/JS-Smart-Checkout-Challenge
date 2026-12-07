@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2, p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #4f2455;
+}
+
+.checkout {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.form-box, .receipt-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #4f2455;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #bd4a95;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: monospace;
+    line-height: 1.7;
+    background-color: #f7f7f7;
+    padding: 15px;
+    border-radius: 6px;
+    min-height: 300px;
+}
+
+@media (max-width: 750px) {
+    .checkout {
+        flex-direction: column;
+    }
+
+    .form-box, .receipt-box {
+        width: 100%;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .form-box, .receipt-box button, p {
+        display: none;
+    }
+
+    .receipt-box {
+        box-shadow: none;
+    }
+}
